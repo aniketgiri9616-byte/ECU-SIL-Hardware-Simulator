@@ -1,0 +1,7 @@
+In modern automotive engineering, validating Electronic Control Unit (ECU) software against critical failures (such as battery thermal runaway or severe voltage drops) on physical high-voltage powertrains is expensive, logistically complex, and physically hazardous.
+
+The Solution: This project implements a Software-in-the-Loop (SIL) simulation environment that models a dual-node automotive network.
+
+Node 1 (BMS/Powertrain ECU) simulates physical vehicle telemetry and incorporates a deterministic fault-injection layer to synthesize high-voltage anomalies safely.
+
+Node 2 (Edge Diagnostics ECU) monitors the network, intercepting and decoding raw hexadecimal payloads in real-time to execute low-latency, rule-based safety alerts.

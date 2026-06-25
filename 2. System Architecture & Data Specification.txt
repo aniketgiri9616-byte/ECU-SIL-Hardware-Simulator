@@ -1,0 +1,30 @@
++------------------------------------+
+|  Node 1: Powertrain/BMS Simulator  |
+|  (Data Packaging & Fault Engine)   |
++-----------------+------------------+
+                  |
+                  | [Raw CAN Frames via ID 0x0A1]
+                  v
+======================================
+      VIRTUAL COMMUNICATION BUS
+======================================
+                  |
+                  | [Real-Time Packet Interception]
+                  v
++------------------------------------+
+|     Node 2: Edge Diagnostics       |
+|  (Hex Decoding & Threshold Rules)  |
++------------------------------------+
+
+
+
+
+
+CAN Data Frame Mapping (Arbitration ID: 0x0A1)
+Data parameters are serialized into a standard 8-byte (64-bit) payload layout:
+
+Byte 0–1 (16-bit, Big-Endian): Battery Pack Voltage (Normal: 350V–400V / Fault: 280V–310V)
+
+Byte 2 (8-bit): Motor Temperature (Normal: 30°C–80°C / Fault: 110°C–130°C)
+
+Byte 3–7 (40-bit): Reserved / Padding (Set to 0x00)

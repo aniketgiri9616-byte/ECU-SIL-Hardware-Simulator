@@ -1,0 +1,6 @@
+
+1.Dependencies are resolved using the system package manager: sudo apt-get install python3-can python3-msgpack -y
+
+2.Node 2 (Receiver) is executed first to establish the socket listener.
+
+3.Node 1 (Sender) is executed in a parallel terminal to initiate data transmission.

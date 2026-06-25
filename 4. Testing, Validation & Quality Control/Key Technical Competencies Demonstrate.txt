@@ -1,0 +1,5 @@
+1.Software-in-the-Loop (SIL) Testing: Demonstrates proficiency in virtual system modeling and validating control logic architectures without relying on physical hardware.
+
+2.Automotive Networking Protocols: Validates a solid understanding of raw CAN data architecture, frame layout definitions, and DBC message matrices.
+
+3.Embedded Software Engineering Principles: Showcases experience with low-level bitwise operations, data serialization/deserialization, and real-time processing rules.
